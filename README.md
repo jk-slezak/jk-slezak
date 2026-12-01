@@ -2,7 +2,7 @@
 
 Fullstack developer with 4+ years of commercial experience building web apps in **React and TypeScript**, and the backend skills to ship features end to end. I turn Figma designs into accessible, responsive, pixel-perfect UIs. I've also delivered complete WordPress projects: custom Gutenberg blocks and ACF, then hosting, DNS and handover to the client.
 
-**Open to work:** Fullstack Developer / Frontend (React, TypeScript) · remote or hybrid (Zielona Góra, Poland) · [LinkedIn](https://www.linkedin.com/in/jakub-ślęzak-542721269/)
+**Open to work:** Fullstack · Backend (Node.js) · Frontend (React, TypeScript) · remote or hybrid (Zielona Góra, Poland) · [LinkedIn](https://www.linkedin.com/in/jakub-ślęzak-542721269/)
 
 ---
 
@@ -10,9 +10,9 @@ Fullstack developer with 4+ years of commercial experience building web apps in 
 
 **[Grunberg](https://github.com/jk-slezak/Grunberg)**: a browser-based text RPG dungeon crawler · [play the demo](https://grunberg-game.vercel.app)
 
-React 19 UI built with atomic design and CSS Modules, on top of a pure TypeScript game engine with unit and property-based tests. A Fastify API is the source of truth: it validates player intents with Zod and stores game state in Postgres (Drizzle) with optimistic locking. Monorepo, CI/CD to Vercel.
+React 19 UI built with atomic design and CSS Modules, on top of a pure TypeScript game engine with unit and property-based tests. Next.js Route Handlers are the source of truth: they validate player intents with Zod and store game state in Postgres (Drizzle) with optimistic locking and an event log. Saved games are HMAC-signed. Monorepo, CI/CD to Vercel with database migrations.
 
-`React` `TypeScript` `Vite` `Fastify` `PostgreSQL` `Vitest`
+`Next.js` `React` `TypeScript` `PostgreSQL` `Drizzle` `Vitest`
 
 #### Selected client work
 
@@ -22,7 +22,7 @@ React 19 UI built with atomic design and CSS Modules, on top of a pure TypeScrip
 
 #### Other things I've built
 
-- [reactive-form](https://github.com/jk-slezak/reactive-form): React Hook Form + Zod validation
+- [reactive-form](https://github.com/jk-slezak/reactive-form): a typed form built with React Hook Form
 - [HTTP-server](https://github.com/jk-slezak/HTTP-server): a minimal HTTP/1.1 server in Rust
 - [Who](https://github.com/jk-slezak/Who): my own implementation of the Unix `who` command in C, which prints the users currently logged in
 

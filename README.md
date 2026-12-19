@@ -1,8 +1,8 @@
 ### Hi, I'm Jakub 👋
 
-Fullstack developer with 4+ years of commercial experience building web apps in **React and TypeScript**, and the backend skills to ship features end to end. I turn Figma designs into accessible, responsive, pixel-perfect UIs. I've also delivered complete WordPress projects: custom Gutenberg blocks and ACF, then hosting, DNS and handover to the client.
+Full-Stack engineer with 5+ years of commercial experience building web apps in **React and TypeScript**, and the backend skills to ship features end to end. I turn Figma designs into accessible, responsive, pixel-perfect UIs.
 
-**Open to work:** Fullstack · Backend (Node.js) · Frontend (React, TypeScript) · remote or hybrid (Zielona Góra, Poland) · [LinkedIn](https://www.linkedin.com/in/jakub-ślęzak-542721269/)
+**Open to work:** Fullstack · Backend (Python, Node.js) · Frontend (React, TypeScript) · remote or hybrid (Zielona Góra, Poland) · [LinkedIn](https://www.linkedin.com/in/jakub-ślęzak-542721269/)
 
 ---
 
@@ -13,14 +13,6 @@ Fullstack developer with 4+ years of commercial experience building web apps in 
 React 19 UI built with atomic design and CSS Modules, on top of a pure TypeScript game engine with unit and property-based tests. Next.js Route Handlers are the source of truth: they validate player intents with Zod and store game state in Postgres (Drizzle) with optimistic locking and an event log. Saved games are HMAC-signed. Monorepo, CI/CD to Vercel with database migrations.
 
 `Next.js` `React` `TypeScript` `PostgreSQL` `Drizzle` `Vitest`
-
-#### Currently learning: C# and .NET
-
-**[Signature Studio](https://github.com/jk-slezak/signature-studio)** (work in progress): an educational project where I learn C# and ASP.NET Core by connecting them to the frontend stack I already know.
-
-The app generates email-client-safe HTML signatures (table layout, inline styles, HTML-encoded directory data) from an organization's user directory. A shared C# library renders the templates. It's used by an ASP.NET Core minimal API and will also power a Blazor WebAssembly component embedded in a React + TypeScript + Less frontend. Microsoft Graph is next on the roadmap. I keep notes that map each .NET concept to its TypeScript/Node equivalent in [LEARNING.md](https://github.com/jk-slezak/signature-studio/blob/main/LEARNING.md).
-
-`C#` `ASP.NET Core` `xUnit` `React` `TypeScript` `Less` `Docker` `GitHub Actions`
 
 #### Selected client work
 
@@ -36,10 +28,8 @@ The app generates email-client-safe HTML signatures (table layout, inline styles
 
 #### Stack
 
-**Frontend:** React · TypeScript · JavaScript · Next.js · Redux · TanStack Query / Router / Table · React Router · GraphQL · Vite · CSS/SCSS & CSS Modules · RWD · a11y
+**Frontend:** React · TypeScript · JavaScript · Next.js · Redux · Zustand · TanStack Query / Router / Table · React Router · GraphQL · Vite · CSS/SCSS & CSS Modules · RWD · a11y
 
-**Backend:** Node.js (NestJS, Fastify) · PHP (Symfony) · Python · WordPress (Gutenberg, ACF) · MySQL · PostgreSQL
+**Backend:** Python (FastAPI) · Node.js (NestJS) · PHP (Symfony) · WordPress (Gutenberg, ACF) · MySQL · PostgreSQL
 
 **Tooling:** GitHub Actions · CI/CD pipelines · Vitest · Vercel · Docker · GNU/Linux · Bash
-
-**Learning:** C# · ASP.NET Core · Blazor · Microsoft Graph · Less
